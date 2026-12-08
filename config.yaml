@@ -1,0 +1,26 @@
+# Configuration de PatternBot.
+# Tous les choix discutables sont ici, pas dans le code.
+
+universe:
+  quote: USDT
+  top_n: 40                    # les 40 paires les plus liquides
+  min_quote_volume: 5000000    # volume 24h minimum en USDT
+  exclude_patterns: ["UP/", "DOWN/", "BULL/", "BEAR/"]   # tokens à levier
+  explicit: []                 # pour figer une liste : ["BTC/USDT", "ETH/USDT"]
+
+data:
+  exchange: binance
+  timeframe: "1h"              # voir README : pourquoi 1h et pas 1m
+  lookback_days: 365
+  cache_dir: data/cache
+
+context:
+  ema_fast: 50
+  ema_slow: 200
+  atr_period: 14
+  rsi_period: 14
+  volume_ma: 20
+
+study:
+  horizons: [1, 4, 12, 24]     # en nombre de bougies
+  min_occurrences: 30

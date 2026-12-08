@@ -1,0 +1,15 @@
+# Coeur
+ccxt>=4.5            # accès unifié aux exchanges (Binance et ~100 autres)
+pandas>=2.2          # manipulation des séries de bougies
+numpy>=1.26
+TA-Lib>=0.6          # 61 patterns chandeliers + indicateurs, en C
+pyarrow>=15          # écriture/lecture du cache parquet
+
+# Configuration et affichage
+PyYAML>=6.0
+python-dotenv>=1.0   # chargement des clés API depuis .env (jamais en dur)
+rich>=13.0           # tableaux lisibles en console
+matplotlib>=3.8      # equity curve (étape 5)
+
+# Tests
+pytest>=8.0
